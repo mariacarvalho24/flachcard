@@ -1,29 +1,29 @@
-function criaCartao(categoria, pergunta, resposta) {
-    let container = document.getElementById('container')
-    let cartao = document.createElement('article')
-    cartao.className = 'cartao'
+criaCartao(
+    'Biologia',
+    'Qual órgão humano consegue se regenerar?',
+    'O fígado, ele é o único órgão capaz de se regenerar completamente.'
+);
 
-    cartao.innerHTML = `
-    <div class="cartao__conteudo">
-    <h3>${categoria}</h3>
-    <div class="cartao__conteudo__pergunta">
-        <p>${pergunta}</p>
-    </div>
-    <div class="cartao__conteudo__resposta">
-        <p>${resposta}</p>
-    </div>
-    </div>
-    `
+criaCartao(
+    'Biologia',
+    'Quantos ossos tem o corpo humano?',
+    '206 ossos. Já os bebês nascem com cerca de 270, que se fundem com o crescimento.'
+);
 
-    let respostaEstaVisivel = false
+criaCartao(
+    'Biologia',
+    'Qual é o maior órgão humano?',
+    'A pele.'
+);
 
-    function viraCartao() {
-        respostaEstaVisivel = !respostaEstaVisivel
-        cartao.classList.toggle('active', respostaEstaVisivel)
-    }
-    cartao.addEventListener('click', viraCartao)
+criaCartao(
+    'Biologia',
+    'Qual o nome do líquido que lubrifica as articulações?',
+    'O nome é líquido sinovial.'
+);
 
-
-    container.appendChild(cartao)
-
-}
+criaCartao(
+    'Biologia',
+    'Qual a função dos glóbulos vermelhos?',
+    'Transportar oxigênio pelo corpo.'
+);
